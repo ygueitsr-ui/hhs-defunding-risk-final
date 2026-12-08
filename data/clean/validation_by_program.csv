@@ -1,0 +1,68 @@
+opdiv,aln,terminated_grants,terminated_obligated,terminated_unliquidated,title,prev_amount,amount,tier,tier_label,intensity
+ACF,93092,3,18194428,13906865.86,Affordable Care Act (ACA) Personal Responsibility Education Program,62976539,64325355,Category 1: Normal,Category 1: Normal,0.22082613749224927
+ACF,93566,2,45863015,16748480.21,Refugee and Entrant Assistance State/Replacement Designee Administered Programs,2651177448,905482638,Category 3: Severe,Category 3: Severe,0.0063173742755826285
+ACF,93596,4,374993.62,275803.38,Child Care Mandatory and Matching Funds of the Child Care and Development Fund,3424304406,3444551126,Category 1: Normal,Category 1: Normal,8.05428920153076e-5
+ACF,93600,1,24998,10023.9,Head Start,11972107637,11758996012,Category 1: Normal,Category 1: Normal,8.372711225065308e-7
+ACF,93670,1,500000,400637.01,Child Abuse and Neglect Discretionary Activities,15626220,13038876,Category 1: Normal,Category 1: Normal,0.025638766765090984
+ACF,93676,29,2193143526,180774732.27,Unaccompanied Alien Children Program,3228639149,2888108476,Category 1: Normal,Category 1: Normal,0.055990999280917164
+CDC,93067,3,20029051,4886974.92,Global AIDS,1655301341,877683953,Category 2: Moderate,Category 2: Moderate,0.0029523173811045684
+CDC,93084,1,1776566,0,"Prevention of Disease, Disability, and Death by Infectious Diseases",91336872,62068203,Category 2: Moderate,Category 2: Moderate,0
+CDC,93135,1,298442,278805.51,Centers for Research and Demonstration for Health Promotion and Disease Prevention,31656962,36680451,Category 1: Normal,Category 1: Normal,0.008807083572959402
+CDC,93136,2,500000,478578.04000000004,Injury Prevention and Control Research and State and Community Based Programs,400354296,454554013,Category 1: Normal,Category 1: Normal,0.0011953862985399314
+CDC,93184,1,913750,422109.45,Disabilities Prevention,30869974,30870202,Category 1: Normal,Category 1: Normal,0.013673787026837147
+CDC,93185,3,1224157,380316.13,"Immunization Research, Demonstration, Public Information and Education Training and Clinical Skills Improvement Projects",124909931,93931192,Category 1: Normal,Category 1: Normal,0.0030447229211903095
+CDC,93262,3,17339875.53,1830801.79,Occupational Safety and Health Program,130267092,127390328,Category 1: Normal,Category 1: Normal,0.01405421554969539
+CDC,93268,147,2946320213,1024315367.91,Immunization Cooperative Agreements,455868302,-112411172,Category 3: Severe,Category 3: Severe,2.2469545774867234
+CDC,93276,4,1125000,763707.5,Drug-Free Communities Support Program Grants,90161344,64294404,Category 1: Normal,Category 1: Normal,0.008470453812223562
+CDC,93283,45,161079112.93,36008547.35,Centers for Disease Control and Prevention Investigations and Technical Assistance,4880871,4646712,Category 1: Normal,Category 1: Normal,7.377483926536883
+CDC,93318,14,76909470,10088593.870000001,"Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security",197385780,194133160,Category 1: Normal,Category 1: Normal,0.05111104695586481
+CDC,93322,1,6329388,3379200.41,CDC Partnership: Strengthening Public Health Laboratories,24944406,44357567,Category 1: Normal,Category 1: Normal,0.13546926753838115
+CDC,93323,115,12111074639,4410768777.18,Epidemiology and Laboratory Capacity for Infectious Diseases (ELC),-2752825199,-2063914112,NA,Not tiered (under $1M last year),NA
+CDC,93326,3,2910000,597452.5700000001,"Strengthening Public Health through Surveillance, Epidemiologic Research, Disease Detection and Prevention",15778691,11488326,Category 1: Normal,Category 1: Normal,0.03786452057398171
+CDC,93354,74,1312853684,273212003.41,Public Health Emergency Response:  Cooperative Agreement for Emergency Response: Public Health Crisis Response,-4508642,56434421,NA,Not tiered (under $1M last year),NA
+CDC,93421,10,82550873,5813712.91,Strengthening Public Health Systems and Services through National Partnerships to Improve and Protect the Nation’s Health,200859731,154316478,Category 1: Normal,Category 1: Normal,0.028944143662126085
+CDC,93495,2,4021636,819444.06,Community Health Workers for Public Health Response and Resilient,1000000,-18290736,Category 3: Severe,Category 3: Severe,0.81944406
+CDC,93919,1,4538868,95020.1,NA,NA,NA,NA,No FY2024 baseline in TAGGS,NA
+CDC,93940,1,600000,322991.39,HIV Prevention and Surveillance Activities-Health Department Based,472583771,360923432,Category 1: Normal,Category 1: Normal,6.834584888866191e-4
+CDC,93945,1,986241,656556.31,Assistance Programs for Chronic Disease Prevention and Control,26275742,25989253,Category 1: Normal,Category 1: Normal,0.02498716534817552
+CDC,93946,4,1161630,615691.98,Cooperative Agreements to Support State-Based Safe Motherhood and Infant Health Initiative Programs,48570378,47316229,Category 1: Normal,Category 1: Normal,0.012676285533540627
+CDC,93967,3,660000,575260.98,Centers for Disease Control and Prevention Collaboration with Academia to Strengthen Public Health,699340178,269952263,Category 2: Moderate,Category 2: Moderate,8.225767632072184e-4
+CDC,93978,1,1800000,746094.63,Sexually Transmitted Diseases (STD) Provider Education Grants,16717159,6880505,Category 2: Moderate,Category 2: Moderate,0.04463046801193911
+CDC,93988,1,1700000,613373.12,Cooperative Agreements for Diabetes Control Programs,92428991,90615040,Category 1: Normal,Category 1: Normal,0.006636155099864717
+CMS,93378,1,13999618,1654426.36,Integrated Care for Kids Model,13925201,13930082,Category 1: Normal,Category 1: Normal,0.1188080775279294
+FDA,93103,7,4235563,2610152.87,Food and Drug Administration Research,250838098,213021240,Category 1: Normal,Category 1: Normal,0.010405727402701005
+NIH,93077,1,8013525,4142359,Family Smoking Prevention and Tobacco Control Act Regulatory Research,52619636,54024374,Category 1: Normal,Category 1: Normal,0.07872268443666162
+NIH,93113,14,13685749.81,2929912.17,Environmental Health,414399064,430434151,Category 1: Normal,Category 1: Normal,0.007070267345005393
+NIH,93121,14,21750910.52,5939195.4799999995,Oral Diseases and Disorders Research,384235372,393073827,Category 1: Normal,Category 1: Normal,0.015457180449279406
+NIH,93172,20,24590441,5890494,Human Genome Research,453959831,427953392,Category 1: Normal,Category 1: Normal,0.012975804460549287
+NIH,93173,47,53435949.09,13333685.61,Research Related to Deafness and Communication Disorders,424988410,425510993,Category 1: Normal,Category 1: Normal,0.03137423349968532
+NIH,93242,101,156470210.81,34249034.92,Mental Health Research Grants,1797054678,1784885904,Category 1: Normal,Category 1: Normal,0.019058426735304935
+NIH,93273,10,3527706,1578862.8199999998,Alcohol Research Programs,430377419,432987130,Category 1: Normal,Category 1: Normal,0.003668554041865286
+NIH,93279,62,78001865.9,23747464.43,Drug Use and Addiction Research Programs,1350339103,1394074085,Category 1: Normal,Category 1: Normal,0.017586296936259276
+NIH,93286,21,13918395,4505418.58,Discovery and Applied Research for Technological Innovations to Improve Human Health,375349419,381090776,Category 1: Normal,Category 1: Normal,0.012003265096302174
+NIH,93307,70,142872205.84,37402580.79,Minority Health and Health Disparities Research,467758845,432751873,Category 1: Normal,Category 1: Normal,0.07996124753130002
+NIH,93310,54,133316533.8,67446288.83,Trans-NIH Research Support,944611071,943410759,Category 1: Normal,Category 1: Normal,0.07140112041943239
+NIH,93350,3,49832689,4599592,National Center for Advancing Translational Sciences,595597944,607420829,Category 1: Normal,Category 1: Normal,0.007722645865950135
+NIH,93360,6,25161499,2368315.02,NA,NA,NA,NA,No FY2024 baseline in TAGGS,NA
+NIH,93361,13,10269467,3593244.4499999997,Nursing Research,159385578,146520406,Category 1: Normal,Category 1: Normal,0.022544351221037075
+NIH,93393,28,63607504.58,13426683.08,Cancer Cause and Prevention Research,770560377,840534035,Category 1: Normal,Category 1: Normal,0.01742456980759082
+NIH,93394,2,5611469,1782032.82,Cancer Detection and Diagnosis Research,542212762,600839037,Category 1: Normal,Category 1: Normal,0.0032865932801485775
+NIH,93395,10,23938431.99,6604908.04,Cancer Treatment Research,1120176551,1241682904,Category 1: Normal,Category 1: Normal,0.005896309857677069
+NIH,93396,20,33673848.88,7166714.47,Cancer Biology Research,866394967,907944664,Category 1: Normal,Category 1: Normal,0.008271879157857574
+NIH,93397,5,40418168.63,4731283.04,Cancer Centers Support Grants,595578195,586486704,Category 1: Normal,Category 1: Normal,0.007944016553527451
+NIH,93398,6,1178219.59,153365.23,Cancer Research Manpower,229908142,218543727,Category 1: Normal,Category 1: Normal,6.670717646876552e-4
+NIH,93837,59,30891355.4,7810079.77,Cardiovascular Diseases Research,2123650569,1843224742,Category 1: Normal,Category 1: Normal,0.0036776670719786387
+NIH,93846,11,20807110,4787501.7,"Arthritis, Musculoskeletal and Skin Diseases Research",589469394,600325923,Category 1: Normal,Category 1: Normal,0.008121713779765808
+NIH,93847,86,74172835.57,16447930.37,"Diabetes, Digestive, and Kidney Diseases Extramural Research",1959025820,2030744896,Category 1: Normal,Category 1: Normal,0.008395974265413204
+NIH,93853,25,25445820.93,6733705.64,Extramural Research Programs in the Neurosciences and Neurological Disorders,2362835460,2337957847,Category 1: Normal,Category 1: Normal,0.002849841114200986
+NIH,93855,126,467958810.75,77184071.92999999,Allergy and Infectious Diseases Research,4224884025,4248064893,Category 1: Normal,Category 1: Normal,0.0182689208681888
+NIH,93859,209,196042168.46,46253062.05,Biomedical Research and Research Training,3031496663,3022497902,Category 1: Normal,Category 1: Normal,0.015257500565488828
+NIH,93865,45,67707188.22,14187891.25,Child Health and Human Development Extramural Research,1300541829,1337059570,Category 1: Normal,Category 1: Normal,0.01090921563123365
+NIH,93866,94,95479373.16,28438775.98,Aging Research,3637088553,3710122002,Category 1: Normal,Category 1: Normal,0.007819104639765422
+NIH,93867,16,13335858,3479908.07,Vision Research,691415134,693731554,Category 1: Normal,Category 1: Normal,0.0050330227078888325
+NIH,93879,1,143391,623.63,Medical Library Assistance,77421725,83235351,Category 1: Normal,Category 1: Normal,8.054974233653409e-6
+NIH,93989,4,3250348,967618.44,International Research and Research Training,88543056,86560341,Category 1: Normal,Category 1: Normal,0.010928225020830544
+SAMHSA,93243,1,1045396,427423.23,Substance Abuse and Mental Health Services Projects of Regional and National Significance,1747688804,3244372799,Category 1: Normal,Category 1: Normal,2.445648384436295e-4
+SAMHSA,93899,5,4796651,1296698.1,Minority HIV/AIDS Fund (MHAF),3599115,0,Category 3: Severe,Category 3: Severe,0.36028248611116903
+SAMHSA,93958,66,779971247,279846777.05,Block Grants for Community Mental Health Services,955050726,669205382,Category 2: Moderate,Category 2: Moderate,0.2930177104016986
+SAMHSA,93959,63,961433587,262969725.47,Block Grants for Prevention and Treatment of Substance Abuse,1870117912,1700182718,Category 1: Normal,Category 1: Normal,0.14061665512243915
