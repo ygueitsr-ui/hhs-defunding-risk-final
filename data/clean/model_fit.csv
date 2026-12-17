@@ -1,0 +1,5 @@
+model,programs,programs_lost_grants,auc
+Model 1: FY2024 change only,338,65,0.5790645252183714
+Model 2: FY2024 change and program size,338,65,0.8234995773457312
+Model 3: FY2025 change and program size,327,63,0.8236531986531986
+"Model 4: FY2024 change, size, and COVID-19 growth",338,65,0.8321780783319245

@@ -1,0 +1,4 @@
+rule,grants,found_in_usaspending,unspent_M,unspent_covid_funded_M,covid_funded_grants,share_covid_funded
+All other terminated grants,1248,1246,666.55180762,41.14478533,24,0.019261637239165328
+CDC grant ended in the notice week,404,404,5760.52147728,5760.39373396,403,0.9975247524752475
+Title names the pandemic (other grants),164,164,569.46648199,561.49025204,141,0.8597560975609756

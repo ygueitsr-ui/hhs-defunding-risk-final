@@ -1,0 +1,9 @@
+size_group,programs,programs_lost,share_programs_lost,median_awards_per_program,active_awards,terminated_awards,share_awards_terminated
+"$1 million to
+$10 million",87,2,0.022988505747126436,14,6159,43,0.006981652865724956
+"$10 million to
+$100 million",135,16,0.11851851851851852,87,32384,103,0.003180583003952569
+"$100 million to
+$1 billion",75,26,0.3466666666666667,398,57098,370,0.00648008686819153
+"$1 billion
+or more",35,21,0.6,1716,125240,1053,0.00840785691472373

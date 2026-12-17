@@ -1,0 +1,64 @@
+opdiv,aln,title,terminated_grants,terminated_unliquidated,prev_amount,amount,slice,slice_band,total_direction
+ACF,93092,Affordable Care Act (ACA) Personal Responsibility Education Program,3,13906865.86,62976539,64325355,0.22082613749224927,More than 20%,Program total rose or held steady in FY2025
+ACF,93566,Refugee and Entrant Assistance State/Replacement Designee Administered Programs,2,16748480.21,2651177448,905482638,0.0063173742755826285,Less than 1%,Program total fell in FY2025
+ACF,93596,Child Care Mandatory and Matching Funds of the Child Care and Development Fund,4,275803.38,3424304406,3444551126,8.05428920153076e-5,Less than 1%,Program total rose or held steady in FY2025
+ACF,93600,Head Start,1,10023.9,11972107637,11758996012,8.372711225065308e-7,Less than 1%,Program total fell in FY2025
+ACF,93670,Child Abuse and Neglect Discretionary Activities,1,400637.01,15626220,13038876,0.025638766765090984,1% to 5%,Program total fell in FY2025
+ACF,93676,Unaccompanied Alien Children Program,29,180774732.27,3228639149,2888108476,0.055990999280917164,5% to 20%,Program total fell in FY2025
+CDC,93067,Global AIDS,3,4886974.92,1655301341,877683953,0.0029523173811045684,Less than 1%,Program total fell in FY2025
+CDC,93084,"Prevention of Disease, Disability, and Death by Infectious Diseases",1,0,91336872,62068203,0,Less than 1%,Program total fell in FY2025
+CDC,93135,Centers for Research and Demonstration for Health Promotion and Disease Prevention,1,278805.51,31656962,36680451,0.008807083572959402,Less than 1%,Program total rose or held steady in FY2025
+CDC,93136,Injury Prevention and Control Research and State and Community Based Programs,2,478578.04000000004,400354296,454554013,0.0011953862985399314,Less than 1%,Program total rose or held steady in FY2025
+CDC,93184,Disabilities Prevention,1,422109.45,30869974,30870202,0.013673787026837147,1% to 5%,Program total rose or held steady in FY2025
+CDC,93185,"Immunization Research, Demonstration, Public Information and Education Training and Clinical Skills Improvement Projects",3,380316.13,124909931,93931192,0.0030447229211903095,Less than 1%,Program total fell in FY2025
+CDC,93262,Occupational Safety and Health Program,3,1830801.79,130267092,127390328,0.01405421554969539,1% to 5%,Program total fell in FY2025
+CDC,93268,Immunization Cooperative Agreements,147,1024315367.91,455868302,-112411172,2.2469545774867234,More than 20%,Program total fell in FY2025
+CDC,93276,Drug-Free Communities Support Program Grants,4,763707.5,90161344,64294404,0.008470453812223562,Less than 1%,Program total fell in FY2025
+CDC,93283,Centers for Disease Control and Prevention Investigations and Technical Assistance,45,36008547.35,4880871,4646712,7.377483926536883,More than 20%,Program total fell in FY2025
+CDC,93318,"Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security",14,10088593.870000001,197385780,194133160,0.05111104695586481,5% to 20%,Program total fell in FY2025
+CDC,93322,CDC Partnership: Strengthening Public Health Laboratories,1,3379200.41,24944406,44357567,0.13546926753838115,5% to 20%,Program total rose or held steady in FY2025
+CDC,93326,"Strengthening Public Health through Surveillance, Epidemiologic Research, Disease Detection and Prevention",3,597452.5700000001,15778691,11488326,0.03786452057398171,1% to 5%,Program total fell in FY2025
+CDC,93421,Strengthening Public Health Systems and Services through National Partnerships to Improve and Protect the Nation’s Health,10,5813712.91,200859731,154316478,0.028944143662126085,1% to 5%,Program total fell in FY2025
+CDC,93495,Community Health Workers for Public Health Response and Resilient,2,819444.06,1000000,-18290736,0.81944406,More than 20%,Program total fell in FY2025
+CDC,93940,HIV Prevention and Surveillance Activities-Health Department Based,1,322991.39,472583771,360923432,6.834584888866191e-4,Less than 1%,Program total fell in FY2025
+CDC,93945,Assistance Programs for Chronic Disease Prevention and Control,1,656556.31,26275742,25989253,0.02498716534817552,1% to 5%,Program total fell in FY2025
+CDC,93946,Cooperative Agreements to Support State-Based Safe Motherhood and Infant Health Initiative Programs,4,615691.98,48570378,47316229,0.012676285533540627,1% to 5%,Program total fell in FY2025
+CDC,93967,Centers for Disease Control and Prevention Collaboration with Academia to Strengthen Public Health,3,575260.98,699340178,269952263,8.225767632072184e-4,Less than 1%,Program total fell in FY2025
+CDC,93978,Sexually Transmitted Diseases (STD) Provider Education Grants,1,746094.63,16717159,6880505,0.04463046801193911,1% to 5%,Program total fell in FY2025
+CDC,93988,Cooperative Agreements for Diabetes Control Programs,1,613373.12,92428991,90615040,0.006636155099864717,Less than 1%,Program total fell in FY2025
+CMS,93378,Integrated Care for Kids Model,1,1654426.36,13925201,13930082,0.1188080775279294,5% to 20%,Program total rose or held steady in FY2025
+FDA,93103,Food and Drug Administration Research,7,2610152.87,250838098,213021240,0.010405727402701005,1% to 5%,Program total fell in FY2025
+NIH,93077,Family Smoking Prevention and Tobacco Control Act Regulatory Research,1,4142359,52619636,54024374,0.07872268443666162,5% to 20%,Program total rose or held steady in FY2025
+NIH,93113,Environmental Health,14,2929912.17,414399064,430434151,0.007070267345005393,Less than 1%,Program total rose or held steady in FY2025
+NIH,93121,Oral Diseases and Disorders Research,14,5939195.4799999995,384235372,393073827,0.015457180449279406,1% to 5%,Program total rose or held steady in FY2025
+NIH,93172,Human Genome Research,20,5890494,453959831,427953392,0.012975804460549287,1% to 5%,Program total fell in FY2025
+NIH,93173,Research Related to Deafness and Communication Disorders,47,13333685.61,424988410,425510993,0.03137423349968532,1% to 5%,Program total rose or held steady in FY2025
+NIH,93242,Mental Health Research Grants,101,34249034.92,1797054678,1784885904,0.019058426735304935,1% to 5%,Program total fell in FY2025
+NIH,93273,Alcohol Research Programs,10,1578862.8199999998,430377419,432987130,0.003668554041865286,Less than 1%,Program total rose or held steady in FY2025
+NIH,93279,Drug Use and Addiction Research Programs,62,23747464.43,1350339103,1394074085,0.017586296936259276,1% to 5%,Program total rose or held steady in FY2025
+NIH,93286,Discovery and Applied Research for Technological Innovations to Improve Human Health,21,4505418.58,375349419,381090776,0.012003265096302174,1% to 5%,Program total rose or held steady in FY2025
+NIH,93307,Minority Health and Health Disparities Research,70,37402580.79,467758845,432751873,0.07996124753130002,5% to 20%,Program total fell in FY2025
+NIH,93310,Trans-NIH Research Support,54,67446288.83,944611071,943410759,0.07140112041943239,5% to 20%,Program total fell in FY2025
+NIH,93350,National Center for Advancing Translational Sciences,3,4599592,595597944,607420829,0.007722645865950135,Less than 1%,Program total rose or held steady in FY2025
+NIH,93361,Nursing Research,13,3593244.4499999997,159385578,146520406,0.022544351221037075,1% to 5%,Program total fell in FY2025
+NIH,93393,Cancer Cause and Prevention Research,28,13426683.08,770560377,840534035,0.01742456980759082,1% to 5%,Program total rose or held steady in FY2025
+NIH,93394,Cancer Detection and Diagnosis Research,2,1782032.82,542212762,600839037,0.0032865932801485775,Less than 1%,Program total rose or held steady in FY2025
+NIH,93395,Cancer Treatment Research,10,6604908.04,1120176551,1241682904,0.005896309857677069,Less than 1%,Program total rose or held steady in FY2025
+NIH,93396,Cancer Biology Research,20,7166714.47,866394967,907944664,0.008271879157857574,Less than 1%,Program total rose or held steady in FY2025
+NIH,93397,Cancer Centers Support Grants,5,4731283.04,595578195,586486704,0.007944016553527451,Less than 1%,Program total fell in FY2025
+NIH,93398,Cancer Research Manpower,6,153365.23,229908142,218543727,6.670717646876552e-4,Less than 1%,Program total fell in FY2025
+NIH,93837,Cardiovascular Diseases Research,59,7810079.77,2123650569,1843224742,0.0036776670719786387,Less than 1%,Program total fell in FY2025
+NIH,93846,"Arthritis, Musculoskeletal and Skin Diseases Research",11,4787501.7,589469394,600325923,0.008121713779765808,Less than 1%,Program total rose or held steady in FY2025
+NIH,93847,"Diabetes, Digestive, and Kidney Diseases Extramural Research",86,16447930.37,1959025820,2030744896,0.008395974265413204,Less than 1%,Program total rose or held steady in FY2025
+NIH,93853,Extramural Research Programs in the Neurosciences and Neurological Disorders,25,6733705.64,2362835460,2337957847,0.002849841114200986,Less than 1%,Program total fell in FY2025
+NIH,93855,Allergy and Infectious Diseases Research,126,77184071.92999999,4224884025,4248064893,0.0182689208681888,1% to 5%,Program total rose or held steady in FY2025
+NIH,93859,Biomedical Research and Research Training,209,46253062.05,3031496663,3022497902,0.015257500565488828,1% to 5%,Program total fell in FY2025
+NIH,93865,Child Health and Human Development Extramural Research,45,14187891.25,1300541829,1337059570,0.01090921563123365,1% to 5%,Program total rose or held steady in FY2025
+NIH,93866,Aging Research,94,28438775.98,3637088553,3710122002,0.007819104639765422,Less than 1%,Program total rose or held steady in FY2025
+NIH,93867,Vision Research,16,3479908.07,691415134,693731554,0.0050330227078888325,Less than 1%,Program total rose or held steady in FY2025
+NIH,93879,Medical Library Assistance,1,623.63,77421725,83235351,8.054974233653409e-6,Less than 1%,Program total rose or held steady in FY2025
+NIH,93989,International Research and Research Training,4,967618.44,88543056,86560341,0.010928225020830544,1% to 5%,Program total fell in FY2025
+SAMHSA,93243,Substance Abuse and Mental Health Services Projects of Regional and National Significance,1,427423.23,1747688804,3244372799,2.445648384436295e-4,Less than 1%,Program total rose or held steady in FY2025
+SAMHSA,93899,Minority HIV/AIDS Fund (MHAF),5,1296698.1,3599115,0,0.36028248611116903,More than 20%,Program total fell in FY2025
+SAMHSA,93958,Block Grants for Community Mental Health Services,66,279846777.05,955050726,669205382,0.2930177104016986,More than 20%,Program total fell in FY2025
+SAMHSA,93959,Block Grants for Prevention and Treatment of Substance Abuse,63,262969725.47,1870117912,1700182718,0.14061665512243915,5% to 20%,Program total fell in FY2025

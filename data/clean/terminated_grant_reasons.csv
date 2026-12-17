@@ -1,0 +1,11 @@
+category,grants,unspent,source,share_grants,share_unspent
+"COVID-19 and pandemic-era funding, named in the title",235,819100562.17,"CDC and NIH termination notices, March 2025",0.12940528634361234,0.11707223705727532
+"Diversity, equity, and inclusion: words named in the orders",121,57818169.76,"Executive Orders 14151 and 14173; NIH ""DEI"" category",0.06662995594713657,0.008263823502242522
+"Diversity, equity, and inclusion: related words",291,291941593.01,"NIH ""DEI"" category",0.16024229074889867,0.041726568094641106
+Gender identity,77,22810203,"Executive Order 14168; NIH ""Gender"" category",0.042400881057268726,0.003260212013364895
+Vaccine hesitancy,11,3948567.7,"NIH ""Vaccine Hesitancy"" category",0.006057268722466961,5.643600739162467e-4
+China,1,0,"NIH ""China"" category",5.506607929515419e-4,0
+"COVID-19 and pandemic-era funding, CDC notices of March 24 to 31, 2025",404,5760521477.28,"CDC termination notices, March 24, 2025",0.22246696035242292,0.8233386315533775
+Concerns about one shelter provider,31,197523212.48,"HHS and Department of Justice press release, March 12, 2025",0.017070484581497798,0.028231557178413656
+Any of these reasons,976,6663314962.31,NA,0.5374449339207048,0.9523729135140584
+None of these reasons,840,333224804.58,NA,0.46255506607929514,0.04762708648594163

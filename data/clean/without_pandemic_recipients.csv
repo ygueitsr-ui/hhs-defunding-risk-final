@@ -1,0 +1,7 @@
+recipient_type,grants,unspent_M,share_grants,share_unspent,scope
+Nonprofits and others,348,513.7562093399999,0.19162995594713655,0.0734300420575423,All terminated grants
+State and local governments,421,6084.72028275,0.23182819383259912,0.8696756518908048,All terminated grants
+Universities,1047,398.0632748,0.5765418502202643,0.05689430605165292,All terminated grants
+Nonprofits and others,238,290.94811941,0.1907051282051282,0.4364973826248612,Without pandemic-era grants
+State and local governments,12,19.13761401,0.009615384615384616,0.02871136765547611,Without pandemic-era grants
+Universities,998,356.4660742,0.7996794871794872,0.5347912497196627,Without pandemic-era grants
